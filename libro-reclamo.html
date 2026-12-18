@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | demo</title>
+
+    <!--Establecer icono pequeño en la pestaña del navegador-->
+    <link rel="icon" type="image/x-icon" href="assets/img/logo.webp">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo.webp">
+
+    <!--Tipografia-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--Vinculo de iconos-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!--Vinculo css-->
+    <link rel="stylesheet" href="assets/css/estilo.css">
+
+</head>
+
+<body>
+    <!--Barra superior informativa-->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-bar-info">
+                <span>
+                    <i class="fas fa-phone"></i>
+                    <i> +51 000 000 000</i>
+                </span>
+            </div>
+            <div class="top-bar-social">
+                <span>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/51960591340" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <header class="header sticky-top">
+        <div class="container">
+            <div class="row align-centro">
+                <a href="index.html">
+                    <img src="assets/img/logo.webp" alt="Tienda | demo" class="logo-ancho">
+                </a>
+
+                <!--boton hamburguesa-->
+                <button class="btn-hamburger" id="btn-menu" aria-label="abrir-menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <!--contenido de navegación-->
+                <nav id="nav-menu">
+                    <ul class="nav-menu">
+                        <!-- Nuevo botón de lupa -->
+                        <li>
+                            <button type="button" class="nav-link btn-search-toggle" id="btn-open-search" aria-label="Abrir buscador" aria-expanded="false">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </li>
+                        <li>
+                            <a href="index.html" class="nav-link">Inicio</a>
+                        </li>
+                        <li>
+                            <a href="producto.html" class="nav-link">Productos</a>
+                        </li>
+                        <li>
+                            <a href="carro.html" class="nav-link">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span id="carrito-contador" class="carrito-badge">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Tarjeta/Panel desplegable del buscador -->
+        <div class="search-dropdown" id="search-dropdown" aria-hidden="true">
+            <div class="search-dropdown-inner">
+                <!-- Barra de búsqueda con línea inferior -->
+                <form action="producto.html" method="GET" class="search-form">
+                    <i class="fa-solid fa-magnifying-glass search-input-icon"></i>
+                    <input 
+                        type="search" 
+                        name="q" 
+                        id="search-input" 
+                        placeholder="¿Qué estás buscando?" 
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="btn-search-submit">BUSCAR</button>
+                    <button type="button" class="btn-search-close" id="btn-close-search" aria-label="Cerrar buscador">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </form>
+
+                <!-- Columnas de opciones y categorías -->
+                <div class="search-suggestions-grid">
+                    <div class="search-column">
+                        <h4 class="search-col-title">BÚSQUEDAS SUGERIDAS</h4>
+                        <ul class="search-list">
+                            <li><a href="producto.html?q=poleras">Poleras oversize</a></li>
+                            <li><a href="producto.html?q=casacas">Casacas urbanas</a></li>
+                            <li><a href="producto.html?q=pantalones">Pantalones cargo</a></li>
+                            <li><a href="producto.html?q=accesorios">Gorras y accesorios</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="search-column">
+                        <h4 class="search-col-title">CATEGORÍAS POPULARES</h4>
+                        <ul class="search-list">
+                            <li><a href="producto.html?categoria=poleras">Poleras</a></li>
+                            <li><a href="producto.html?categoria=casacas">Casacas</a></li>
+                            <li><a href="producto.html?categoria=pantalones">Pantalones</a></li>
+                            <li><a href="producto.html?categoria=accesorios">Accesorios</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="padding-xl">
+        <div class="container legal-contenedor">
+            <h1>Libro de Reclamaciones</h1>
+            <p class="text-centro">Completa este formulario para registrar tu reclamo o queja sobre tu pedido o atención.</p>
+
+            <div class="reclamacion-proveedor">
+                <p><strong>Tienda:</strong> [Nombre del emprendimiento]</p>
+                <p><strong>Contacto / Zona de atención:</strong> [WhatsApp o correo] — [Ciudad / Distrito]</p>
+                <p><strong>Fecha:</strong> <span id="fecha-reclamo"></span></p>
+            </div>
+
+            <form id="form-reclamaciones" class="form-legal">
+                <h3>1. Tus datos</h3>
+                <div class="form-grid">
+                    <div class="form-grupo">
+                        <label for="rec-nombre">Nombres y Apellidos *</label>
+                        <input type="text" id="rec-nombre" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="rec-doc">Documento (DNI o identificación) *</label>
+                        <input type="text" id="rec-doc" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="rec-tel">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="rec-tel" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="rec-email">Correo electrónico (opcional)</label>
+                        <input type="email" id="rec-email">
+                    </div>
+                </div>
+                <div class="form-grupo">
+                    <label for="rec-direccion">Dirección / Distrito *</label>
+                    <input type="text" id="rec-direccion" required>
+                </div>
+
+                <h3>2. Producto o pedido</h3>
+                <div class="form-grid">
+                    <div class="form-grupo">
+                        <label for="rec-bien">Tipo *</label>
+                        <select id="rec-bien" required>
+                            <option value="Producto">Producto</option>
+                            <option value="Atención / Envío">Atención / Envío</option>
+                        </select>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="rec-monto">Monto aproximado (S/)</label>
+                        <input type="number" step="0.01" id="rec-monto" placeholder="0.00">
+                    </div>
+                </div>
+                <div class="form-grupo">
+                    <label for="rec-desc-bien">¿Qué producto o pedido es? *</label>
+                    <input type="text" id="rec-desc-bien" required>
+                </div>
+
+                <h3>3. Detalle del reclamo o queja</h3>
+                <div class="form-grupo">
+                    <label for="rec-tipo">Motivo *</label>
+                    <select id="rec-tipo" required>
+                        <option value="Reclamo">Reclamo (problema con el producto o entrega)</option>
+                        <option value="Queja">Queja (malestar por la atención)</option>
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label for="rec-detalle">Cuéntanos qué ocurrió *</label>
+                    <textarea id="rec-detalle" rows="4" required></textarea>
+                </div>
+                <div class="form-grupo">
+                    <label for="rec-pedido">¿Qué solución esperas? *</label>
+                    <textarea id="rec-pedido" rows="3" required></textarea>
+                </div>
+
+                <!-- 2 Casillas de consentimiento separadas -->
+                <div class="consentimiento-box">
+                    <label class="consentimiento-item">
+                        <input type="checkbox" id="rec-chk-terminos" required>
+                        <span>
+                            Acepto los
+                            <a href="terminos.html" target="_blank" rel="noopener noreferrer" class="link-legal">
+                                Términos y Condiciones
+                            </a>
+                            y confirmo que la información enviada es correcta.
+                        </span>
+                    </label>
+
+                    <label class="consentimiento-item">
+                        <input type="checkbox" id="rec-chk-privacidad" required>
+                        <span>
+                            Acepto la
+                            <a href="privacidad.html" target="_blank" rel="noopener noreferrer" class="link-legal">
+                                Política de Privacidad
+                            </a>
+                            para que usen mis datos en la atención de este mensaje.
+                        </span>
+                    </label>
+                </div>
+
+                <p class="legal-nota">
+                    * Te responderemos por el medio de contacto indicado a la brevedad posible.
+                </p>
+
+                <button type="submit" class="btn">Enviar reclamo</button>
+            </form>
+
+            <div id="constancia-reclamo" class="constancia-box" hidden></div>
+        </div>
+    </main>
+
+    <!--pie de pagina-->
+    <footer id="pie" class="padding-xl">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col footer-col">
+                    <h3 class="footer-titulo">Enlaces Rápidos</h3> <!-- Encabezado de nivel 3 para la lista de enlaces de interés -->
+                    <ul class="footer-menu"> <!-- Lista sin viñetas por defecto para los accesos directos -->
+                        <li><a href="index.html"><i class="fa-solid fa-caret-right"></i>Inicio</a></li>
+                        <li><a href="producto.html"><i class="fa-solid fa-caret-right"></i>Producto</a></li>
+                        <li><a href="carro.html"><i class="fa-solid fa-caret-right"></i>Carrito</a></li>
+                    </ul>
+                </div>
+
+                <div class="col footer-col">
+                    <h3 class="footer-titulo">Contáctanos</h3> <!-- Encabezado de nivel 3 para los canales oficiales de atención -->
+                    <p class="footer-contacto"> <!-- Párrafo que contiene el enlace de llamada directa con icono -->
+                        <i class="fas fa-phone"></i> 
+                        <a href="tel:+51000000000">+51 000 000 000</a> <!-- Protocolo tel para iniciar llamadas directas desde teléfonos móviles -->
+                    </p>
+                    
+                    <p class="footer-contacto"> <!-- Párrafo con la ubicación física y el icono de marcador geográfico -->
+                        <i class="fas fa-map-marker-alt"></i> Av. Universitaria 123, Lima <!-- Dirección de la sede local de atención al cliente -->
+                    </p>
+                </div>
+
+                <div class="col footer-col">
+                    <h3 class="footer-titulo">Información Legal</h3>
+                    <ul class="footer-menu">
+                        <li><a href="terminos.html"><i class="fa-solid fa-caret-right"></i>Términos y Condiciones</a></li>
+                        <li><a href="privacidad.html"><i class="fa-solid fa-caret-right"></i>Política de Privacidad</a></li>
+                        <li><a href="terminos.html#reembolsos"><i class="fa-solid fa-caret-right"></i>Cambios y Devoluciones</a></li>
+                        <li>
+                            <a href="libro-reclamo.html" class="footer-reclamaciones">
+                                <i class="fa-solid fa-book-open"></i> Libro de Reclamaciones
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom"> <!-- Barra inferior flexible separada por un borde superior tenue y espacio entre extremos -->
+                <div class="footer-copy"> <!-- Texto legal del aviso de derechos reservados con entidad tipográfica copyright -->
+                    <p>&copy; 2026 Tu Tienda. Todos los derechos reservados.</p>
+                </div>
+                <div class="footer-social">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                <a href="https://wa.me/51960591340" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!--conectar javascript-->
+    <script src="assets/js/buscar.js"></script>
+    <script src="assets/js/producto.js"></script>
+    <script src="assets/js/carro.js"></script>
+</body>
+</html>
